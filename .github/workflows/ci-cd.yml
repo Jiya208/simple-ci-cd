@@ -32,8 +32,8 @@ jobs:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
         with:
           args: >
-            -Dsonar.projectKey=YOUR_PROJECT_KEY
-            -Dsonar.organization=YOUR_ORGANIZATION_KEY
+            -Dsonar.projectKey=Jiya208_simple-ci-cd
+            -Dsonar.organization=Jiya208
             -Dsonar.sources=.
             -Dsonar.exclusions=node_modules/**,coverage/**
 
